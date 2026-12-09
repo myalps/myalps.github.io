@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Anreise · MYALPS Pure</title>
+<!-- ============================================================= -->
+<!--  MYALPS · ANREISE-INFOS  (Link aus der Anreise-E-Mail)        -->
+<!--  Texte DE/EN unten in "ANREISE". Adresse/WLAN/Parken kommen   -->
+<!--  aus haeuser.js. Aussehen: assets/anreise.css + anreise.js    -->
+<!--  NIEMALS Tuercodes, Safe-Codes oder Apartment-Nr. eintragen!  -->
+<!-- ============================================================= -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/anreise.css">
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script src="../../haeuser.js"></script>
+<script>
+window.ANREISE = {
+  slug: "pure",
+  name: "MYALPS Pure",
+  de: {
+    heroSub: "Das MYALPS Pure hat keine Rezeption – hier findest du Schritt für Schritt, wie du zu deinem Apartment kommst.",
+    mailNote: "<strong>Nummer und Code deines Schlüsselsafes sowie deine Apartment-Nummer</strong> stehen aus Sicherheitsgründen nur in deiner persönlichen E-Mail von MYALPS.",
+    steps: [
+      { title: "Ankommen &amp; Parken", items: [
+        "@adresse",
+        "Du kannst dein Auto <strong>neben dem Haus vor dem Gartentor</strong> abstellen oder <strong>hintereinander vor der Haupteingangstüre</strong>."
+      ]},
+      { title: "Schlüssel holen", items: [
+        "Die <strong>Schlüsselsafes</strong> befinden sich <strong>links neben dem Garagentor</strong>.",
+        "Öffne den Safe mit der <strong>Nummer aus deiner E-Mail</strong> – mit dem Code, der ebenfalls in der E-Mail steht."
+      ]},
+      { title: "Dein Apartment", items: [
+        "Dein Apartment ist ab <strong>16:00 Uhr</strong> bezugsfertig. Nummer und Stockwerk stehen in deiner E-Mail.",
+        "@wlan"
+      ]},
+      { title: "Abreise", items: [
+        "Check-out ist am Abreisetag <strong>spätestens um 09:30 Uhr</strong>."
+      ]}
+    ]
+  },
+  en: {
+    heroSub: "MYALPS Pure has no reception – here is how to get to your apartment, step by step.",
+    mailNote: "For security reasons, the <strong>number and code of your key safe and your apartment number</strong> are only in your personal email from MYALPS.",
+    steps: [
+      { title: "Arrival &amp; parking", items: [
+        "@adresse",
+        "You can park <strong>next to the house in front of the garden gate</strong> or <strong>one behind the other in front of the main entrance</strong>."
+      ]},
+      { title: "Pick up your keys", items: [
+        "The <strong>key safes</strong> are <strong>to the left of the garage door</strong>.",
+        "Open the safe with the <strong>number from your email</strong> – using the code that is also in your email."
+      ]},
+      { title: "Your apartment", items: [
+        "Your apartment is ready from <strong>4:00 PM</strong>. Number and floor are in your email.",
+        "@wlan"
+      ]},
+      { title: "Departure", items: [
+        "Check-out on your day of departure is <strong>by 9:30 AM at the latest</strong>."
+      ]}
+    ]
+  }
+};
+</script>
+<script src="../../assets/anreise.js"></script>
+</body>
+</html>

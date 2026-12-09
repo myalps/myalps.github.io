@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Anreise · MYALPS Tirol</title>
+<!-- ============================================================= -->
+<!--  MYALPS · ANREISE-INFOS  (Link aus der Anreise-E-Mail)        -->
+<!--  Texte DE/EN unten in "ANREISE". Adresse/WLAN/Parken kommen   -->
+<!--  aus haeuser.js. Aussehen: assets/anreise.css + anreise.js    -->
+<!--  NIEMALS Tuercodes, Safe-Codes oder Apartment-Nr. eintragen!  -->
+<!-- ============================================================= -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/anreise.css">
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script src="../../haeuser.js"></script>
+<script>
+window.ANREISE = {
+  slug: "tirol",
+  name: "MYALPS Tirol",
+  de: {
+    heroSub: "Unsere Rezeption ist nicht immer besetzt – hier findest du Schritt für Schritt, wie du zu deinem Apartment kommst.",
+    mailNote: "Den <strong>Code für den Schlüsselsafe</strong> findest du aus Sicherheitsgründen nur in deiner persönlichen E-Mail von MYALPS.",
+    steps: [
+      { title: "Ankommen &amp; Parken", items: [
+        "!Achtung: Das MYALPS Tirol liegt in Ötz, Hauptstraße 48 – nicht in Umhausen!",
+        "@adresse",
+        "@parken"
+      ]},
+      { title: "Schlüsselkarte holen", items: [
+        "Der <strong>schwarze Schlüsselsafe</strong> befindet sich <strong>rechts neben der Eingangstüre</strong>.",
+        "Gib den Code aus deiner E-Mail ein und bestätige mit <strong>#</strong> – es öffnet sich ein kleines Fach mit deinen Schlüsselkarten.",
+        "Die <strong>Nummer deines Apartments</strong> steht auf der Schlüsselkarte."
+      ]},
+      { title: "Dein Apartment", items: [
+        "Dein Apartment ist ab <strong>16:00 Uhr</strong> bezugsfertig.",
+        "Die Schlüsselkarte öffnet auch die <strong>Tiefgarage</strong> und den <strong>Bike- bzw. Skiraum</strong>.",
+        "Von der Tiefgarage fährt ein <strong>Aufzug</strong> zu den Apartments.",
+        "@wlan"
+      ]},
+      { title: "Wellness &amp; Wine-Lounge", items: [
+        "Der <strong>Wellnessbereich</strong> ist im 3. Stock und täglich von <strong>16:00 bis 22:00 Uhr</strong> geöffnet.",
+        "In der <strong>Wine-Lounge</strong> im Dachgeschoss kannst du dir Produkte selbst nehmen. Trag sie bitte in die Liste ein – wir buchen sie auf deine Apartment-Rechnung."
+      ]},
+      { title: "Abreise", items: [
+        "Check-out ist am Abreisetag <strong>spätestens um 09:30 Uhr</strong>."
+      ]}
+    ]
+  },
+  en: {
+    heroSub: "Our reception is not always staffed – here is how to get to your apartment, step by step.",
+    mailNote: "For security reasons, the <strong>key safe code</strong> is only in your personal email from MYALPS.",
+    steps: [
+      { title: "Arrival &amp; parking", items: [
+        "!Please note: MYALPS Tirol is located in Oetz, Hauptstraße 48 – not in Umhausen!",
+        "@adresse",
+        "@parken"
+      ]},
+      { title: "Pick up your key card", items: [
+        "The <strong>black key safe</strong> is <strong>to the right of the entrance door</strong>.",
+        "Enter the code from your email and confirm with <strong>#</strong> – a small compartment with your key cards will open.",
+        "Your <strong>apartment number</strong> is printed on the key card."
+      ]},
+      { title: "Your apartment", items: [
+        "Your apartment is ready from <strong>4:00 PM</strong>.",
+        "The key card also opens the <strong>underground garage</strong> and the <strong>bike and ski room</strong>.",
+        "A <strong>lift</strong> takes you from the underground garage to the apartments.",
+        "@wlan"
+      ]},
+      { title: "Wellness &amp; wine lounge", items: [
+        "The <strong>wellness area</strong> is on the 3rd floor and open daily from <strong>4:00 PM to 10:00 PM</strong>.",
+        "In the <strong>wine lounge</strong> on the top floor you are welcome to help yourself. Please note what you take on the list – we'll add it to your apartment bill."
+      ]},
+      { title: "Departure", items: [
+        "Check-out on your day of departure is <strong>by 9:30 AM at the latest</strong>."
+      ]}
+    ]
+  }
+};
+</script>
+<script src="../../assets/anreise.js"></script>
+</body>
+</html>

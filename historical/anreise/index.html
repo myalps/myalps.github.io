@@ -5,335 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>Anreise · MYALPS Historical</title>
-
 <!-- ============================================================= -->
-<!--  MYALPS · ANREISE-INFOS (Link aus der Anreise-E-Mail)         -->
-<!--                                                                -->
-<!--  Die Texte (DE/EN) stehen im <script> unten im Objekt         -->
-<!--  "content". Adresse und WLAN kommen aus  haeuser.js .         -->
-<!--                                                                -->
-<!--  SICHERHEIT – BITTE LESEN:                                    -->
-<!--  Diese Seite ist oeffentlich. NIEMALS Tuercode, Code vom      -->
-<!--  Schluesselkasten oder Apartment-Nummer hier eintragen.       -->
-<!--  Diese Daten gehoeren nur in die persoenliche E-Mail.         -->
+<!--  MYALPS · ANREISE-INFOS  (Link aus der Anreise-E-Mail)        -->
+<!--  Texte DE/EN unten in "ANREISE". Adresse/WLAN/Parken kommen   -->
+<!--  aus haeuser.js. Aussehen: assets/anreise.css + anreise.js    -->
+<!--  NIEMALS Tuercodes, Safe-Codes oder Apartment-Nr. eintragen!  -->
 <!-- ============================================================= -->
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-  :root{
-    --spruce:#123a31;
-    --spruce-deep:#0d2b25;
-    --snow:#f6f4ed;
-    --card:#ffffff;
-    --ink:#182320;
-    --muted:#5e6c65;
-    --amber:#e6a13c;
-    --amber-deep:#b9762a;
-    --line:#e5e0d3;
-    --line-dark:rgba(255,255,255,.14);
-    --warn:#b3261e;
-    --warn-bg:#fdecea;
-    --display:"Bricolage Grotesque",sans-serif;
-    --body:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    font-family:var(--body);background:var(--snow);color:var(--ink);
-    line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh;
-  }
-  .wrap{max-width:560px;margin:0 auto;background:var(--snow)}
-
-  /* ---------- Sprachumschalter ---------- */
-  .langbar{display:flex;justify-content:flex-end;gap:6px;padding:14px 20px 0}
-  .langbar button{
-    font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.04em;
-    color:#cdd8d3;background:transparent;border:1px solid var(--line-dark);
-    border-radius:999px;padding:5px 12px;cursor:pointer;
-    transition:background .15s,color .15s,border-color .15s;
-  }
-  .langbar button:hover{background:rgba(255,255,255,.08)}
-  .langbar button[aria-pressed="true"]{background:var(--amber);color:var(--spruce-deep);border-color:var(--amber)}
-  .langbar button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
-
-  /* ---------- Hero ---------- */
-  .hero{background:var(--spruce);color:#eef3f0;padding:0 24px}
-  .hero-inner{padding:34px 0 60px}
-  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:5px}
-  .brand{font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:.01em;color:var(--amber)}
-  h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,8.5vw,42px);line-height:1.08;letter-spacing:-.01em;margin:16px 0 14px}
-  .hero p{font-size:17px;color:#c3d1cb;max-width:32ch}
-  .ridge{display:block;width:100%;height:44px;color:var(--snow)}
-
-  /* ---------- Inhalt ---------- */
-  .content{padding:8px 20px 40px}
-
-  /* Hinweis: Codes stehen in der E-Mail */
-  .mail-card{
-    background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);
-    border-radius:14px;padding:18px 20px;margin-top:-24px;position:relative;
-    box-shadow:0 12px 30px -18px rgba(18,58,49,.4);
-    display:flex;gap:14px;align-items:flex-start;
-  }
-  .mail-icon{
-    flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:#fbf0dc;color:var(--amber-deep);
-    display:flex;align-items:center;justify-content:center;
-  }
-  .mail-icon svg{width:22px;height:22px}
-  .mail-card p{color:var(--muted);font-size:15px}
-  .mail-card strong{color:var(--ink);font-weight:600}
-
-  /* Schritte */
-  .step{
-    background:var(--card);border:1px solid var(--line);border-radius:14px;
-    padding:20px 20px 18px;margin-top:16px;
-  }
-  .step-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-  .step-num{
-    flex:0 0 32px;width:32px;height:32px;border-radius:50%;
-    background:var(--spruce);color:#fff;font-family:var(--display);font-weight:600;font-size:15px;
-    display:flex;align-items:center;justify-content:center;
-  }
-  .step h2{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.2}
-  .step ul{list-style:none}
-  .step li{position:relative;padding:7px 0 7px 18px;font-size:15.5px;color:var(--ink)}
-  .step li::before{
-    content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--amber);
-  }
-  .step li strong{font-weight:600}
-  .step li .sub{display:block;color:var(--muted);font-size:14px}
-
-  .first-title{
-    font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--muted);margin:34px 0 0;
-  }
-
-  /* WhatsApp-Warnung */
-  .warn{
-    margin-top:26px;background:var(--warn-bg);border:1px solid #f3c6c2;border-left:4px solid var(--warn);
-    border-radius:14px;padding:18px 20px;color:var(--warn);font-size:15px;
-  }
-  .warn strong{display:block;font-family:var(--display);font-size:17px;margin-bottom:4px}
-
-  /* Kontakt */
-  .contact{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
-  .btn{
-    display:flex;align-items:center;justify-content:center;gap:9px;
-    text-decoration:none;font-weight:600;font-size:15.5px;padding:15px 10px;border-radius:12px;
-    transition:background .15s;
-  }
-  .btn svg{width:19px;height:19px}
-  .btn-call{background:var(--spruce);color:#fff}
-  .btn-call:hover{background:var(--spruce-deep)}
-  .btn-mail{background:var(--card);color:var(--spruce);border:1px solid var(--line)}
-  .btn-mail:hover{background:#efece3}
-  .btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-  .reach{text-align:center;color:var(--muted);font-size:13.5px;margin-top:10px}
-
-  footer{text-align:center;padding:30px 20px 40px;color:var(--muted);font-size:12.5px}
-  footer .fbrand{font-family:var(--display);font-weight:600;color:var(--ink)}
-
-  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style>
+<link rel="stylesheet" href="../../assets/anreise.css">
 </head>
-
 <body>
-<div class="wrap">
-
-  <div class="hero">
-    <div class="langbar" role="group" aria-label="Sprache / Language">
-      <button data-lang="de" aria-pressed="true">DE</button>
-      <button data-lang="en" aria-pressed="false">EN</button>
-    </div>
-    <div class="hero-inner">
-      <div class="eyebrow" data-i18n="eyebrow"></div>
-      <div class="brand">MYALPS Historical</div>
-      <h1 data-i18n="heroTitle"></h1>
-      <p data-i18n="heroSub"></p>
-    </div>
-  </div>
-
-  <svg class="ridge" viewBox="0 0 560 44" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="currentColor" d="M0 44 L0 30 L70 12 L130 26 L210 4 L300 24 L370 10 L450 28 L520 14 L560 26 L560 44 Z"/>
-  </svg>
-
-  <div class="content">
-
-    <div class="mail-card">
-      <div class="mail-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="9" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
-      </div>
-      <p data-i18n="mailNote"></p>
-    </div>
-
-    <h3 class="first-title" data-i18n="stepsTitle"></h3>
-
-    <!-- 1 · Ankommen & Parken -->
-    <section class="step">
-      <div class="step-head"><span class="step-num">1</span><h2 data-i18n="s1Title"></h2></div>
-      <ul>
-        <li id="rowAdresse"><span data-i18n="lblAddress"></span> <strong id="hausAdresse"></strong></li>
-        <li data-i18n="s1a"></li>
-        <li data-i18n="s1b"></li>
-      </ul>
-    </section>
-
-    <!-- 2 · Schluessel -->
-    <section class="step">
-      <div class="step-head"><span class="step-num">2</span><h2 data-i18n="s2Title"></h2></div>
-      <ul>
-        <li data-i18n="s2a"></li>
-        <li data-i18n="s2b"></li>
-        <li data-i18n="s2c"></li>
-      </ul>
-    </section>
-
-    <!-- 3 · Apartment & WLAN -->
-    <section class="step">
-      <div class="step-head"><span class="step-num">3</span><h2 data-i18n="s3Title"></h2></div>
-      <ul>
-        <li data-i18n="s3a"></li>
-        <li id="rowWlan"><span data-i18n="lblWifi"></span> <strong id="hausWlan"></strong><span class="sub" id="rowWlanPw"><span data-i18n="lblWifiPw"></span> <strong id="hausWlanPw"></strong></span></li>
-      </ul>
-    </section>
-
-    <!-- 4 · Abreise -->
-    <section class="step">
-      <div class="step-head"><span class="step-num">4</span><h2 data-i18n="s4Title"></h2></div>
-      <ul>
-        <li data-i18n="s4a"></li>
-        <li data-i18n="s4b"></li>
-      </ul>
-    </section>
-
-    <!-- WhatsApp-Warnung -->
-    <div class="warn" role="note">
-      <strong data-i18n="warnTitle"></strong>
-      <span data-i18n="warnBody"></span>
-    </div>
-
-    <!-- Kontakt -->
-    <div class="contact">
-      <a class="btn btn-call" id="callLink" href="tel:+43720502525">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5c0 8 6 14 14 14 .9 0 1.6-.4 2-1.1l.8-1.4a1.3 1.3 0 0 0-.5-1.7l-2.8-1.5a1.3 1.3 0 0 0-1.6.3l-.9 1c-1.9-1-3.4-2.5-4.4-4.4l1-.9a1.3 1.3 0 0 0 .3-1.6L10.7 5.2a1.3 1.3 0 0 0-1.7-.5L7.6 5.5c-.7.4-1.1 1.1-1.1 2Z"/></svg>
-        <span data-i18n="callLabel"></span>
-      </a>
-      <a class="btn btn-mail" href="mailto:info@myalps.at">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6l9 7 9-7"/></svg>
-        <span data-i18n="mailLabel"></span>
-      </a>
-    </div>
-    <p class="reach" data-i18n="reach"></p>
-
-    <footer>
-      <span class="fbrand">MYALPS</span> · <span data-i18n="footer"></span>
-    </footer>
-  </div>
-</div>
+<div class="wrap" id="app"></div>
 
 <script src="../../haeuser.js"></script>
 <script>
-/* =============================================================
-   SPRACHEN – hier den Text anpassen. Struktur nicht veraendern.
-   ============================================================= */
-const content = {
-  de:{
-    eyebrow:"Deine Anreise ins",
-    heroTitle:"Alles für deine Ankunft.",
-    heroSub:"Das MYALPS Historical hat keine Rezeption – hier findest du Schritt für Schritt, wie du ins Haus kommst.",
-    mailNote:"<strong>Türcode, Code für den Schlüsselkasten und deine Apartment-Nummer</strong> stehen aus Sicherheitsgründen nur in deiner persönlichen E-Mail von MYALPS.",
-    stepsTitle:"So geht's",
-    s1Title:"Ankommen &amp; Parken",
-    lblAddress:"Adresse:",
-    s1a:"Parke dein Auto bei der Anreise bitte auf den <strong>markierten Parkplätzen neben dem Haus</strong>.",
-    s1b:"Danach kannst du das Auto dort stehen lassen oder in die <strong>Tiefgarage</strong> auf deinen zugewiesenen Platz stellen – mit deinem Schlüssel.<span class=\"sub\">Durchfahrtshöhe Tiefgarage: 2 m</span>",
-    s2Title:"Schlüssel holen",
-    s2a:"Öffne die <strong>Haupteingangstüre</strong> mit dem Code aus deiner E-Mail.",
-    s2b:"Im Eingangsbereich findest du <strong>links einen weißen Schlüsselkasten</strong>. Den Code dafür findest du ebenfalls in deiner E-Mail.",
-    s2c:"Dein Schlüssel passt für die <strong>Eingangstüre, dein Apartment und die Tiefgarage</strong>.",
-    s3Title:"Dein Apartment",
-    s3a:"Dein Apartment ist ab <strong>16:00 Uhr</strong> bezugsfertig. Nummer und Stockwerk stehen in deiner E-Mail.",
-    lblWifi:"WLAN:",
-    lblWifiPw:"Passwort:",
-    s4Title:"Abreise",
-    s4a:"Check-out ist am Abreisetag <strong>spätestens um 09:30 Uhr</strong>.",
-    s4b:"Leg die Schlüssel bitte erst am Abreisetag wieder <strong>in den Schlüsselkasten</strong> im Eingangsbereich.",
-    warnTitle:"Achtung: MYALPS schreibt nie per WhatsApp!",
-    warnBody:"Wenn du über WhatsApp eine Nachricht zu deinem Aufenthalt bekommst, ist sie nicht von uns. Bitte nicht antworten und keine Links öffnen – melde dich lieber direkt bei uns.",
-    callLabel:"Anrufen",
-    mailLabel:"E-Mail",
-    reach:"+43 720 502525 · info@myalps.at · täglich 07:30 – 19:00 Uhr",
-    footer:"Wir wünschen dir eine gute Anreise und einen tollen Aufenthalt."
+window.ANREISE = {
+  slug: "historical",
+  name: "MYALPS Historical",
+  de: {
+    heroSub: "Das MYALPS Historical hat keine Rezeption – hier findest du Schritt für Schritt, wie du ins Haus kommst.",
+    mailNote: "<strong>Türcode, Code für den Schlüsselkasten und deine Apartment-Nummer</strong> stehen aus Sicherheitsgründen nur in deiner persönlichen E-Mail von MYALPS.",
+    steps: [
+      { title: "Ankommen &amp; Parken", items: [
+        "@adresse",
+        "Parke dein Auto bei der Anreise bitte auf den <strong>markierten Parkplätzen neben dem Haus</strong>.",
+        "Danach kannst du das Auto dort stehen lassen oder in die <strong>Tiefgarage</strong> auf deinen zugewiesenen Platz stellen – mit deinem Schlüssel.<span class=\"sub\">Durchfahrtshöhe Tiefgarage: 2 m</span>"
+      ]},
+      { title: "Schlüssel holen", items: [
+        "Öffne die <strong>Haupteingangstüre</strong> mit dem Code aus deiner E-Mail.",
+        "Im Eingangsbereich findest du <strong>links einen weißen Schlüsselkasten</strong>. Den Code dafür findest du ebenfalls in deiner E-Mail.",
+        "Dein Schlüssel passt für die <strong>Eingangstüre, dein Apartment und die Tiefgarage</strong>."
+      ]},
+      { title: "Dein Apartment", items: [
+        "Dein Apartment ist ab <strong>16:00 Uhr</strong> bezugsfertig. Nummer und Stockwerk stehen in deiner E-Mail.",
+        "@wlan"
+      ]},
+      { title: "Abreise", items: [
+        "Check-out ist am Abreisetag <strong>spätestens um 09:30 Uhr</strong>.",
+        "Leg die Schlüssel bitte erst am Abreisetag wieder <strong>in den Schlüsselkasten</strong> im Eingangsbereich."
+      ]}
+    ]
   },
-  en:{
-    eyebrow:"Your arrival at",
-    heroTitle:"Everything for your arrival.",
-    heroSub:"MYALPS Historical has no reception – here is how to get into the house, step by step.",
-    mailNote:"For security reasons, the <strong>door code, the key box code and your apartment number</strong> are only in your personal email from MYALPS.",
-    stepsTitle:"How it works",
-    s1Title:"Arrival &amp; parking",
-    lblAddress:"Address:",
-    s1a:"When you arrive, please park on the <strong>marked parking spaces next to the house</strong>.",
-    s1b:"Afterwards you can leave your car there or park it in the <strong>underground garage</strong> on your assigned space – using your key.<span class=\"sub\">Garage clearance height: 2 m</span>",
-    s2Title:"Pick up your keys",
-    s2a:"Open the <strong>main entrance door</strong> with the code from your email.",
-    s2b:"In the entrance area you'll find a <strong>white key box on the left</strong>. Its code is also in your email.",
-    s2c:"Your key opens the <strong>entrance door, your apartment and the underground garage</strong>.",
-    s3Title:"Your apartment",
-    s3a:"Your apartment is ready from <strong>4:00 PM</strong>. Number and floor are in your email.",
-    lblWifi:"Wi-Fi:",
-    lblWifiPw:"Password:",
-    s4Title:"Departure",
-    s4a:"Check-out on your day of departure is <strong>by 9:30 AM at the latest</strong>.",
-    s4b:"Please put the keys back <strong>into the key box</strong> in the entrance area only on your day of departure.",
-    warnTitle:"Please note: MYALPS never contacts you via WhatsApp!",
-    warnBody:"If you receive a WhatsApp message about your stay, it is not from us. Please don't reply or open any links – contact us directly instead.",
-    callLabel:"Call",
-    mailLabel:"Email",
-    reach:"+43 720 502525 · info@myalps.at · daily 7:30 am – 7:00 pm",
-    footer:"Have a safe journey and a wonderful stay."
+  en: {
+    heroSub: "MYALPS Historical has no reception – here is how to get into the house, step by step.",
+    mailNote: "For security reasons, the <strong>door code, the key box code and your apartment number</strong> are only in your personal email from MYALPS.",
+    steps: [
+      { title: "Arrival &amp; parking", items: [
+        "@adresse",
+        "When you arrive, please park on the <strong>marked parking spaces next to the house</strong>.",
+        "Afterwards you can leave your car there or park it in the <strong>underground garage</strong> on your assigned space – using your key.<span class=\"sub\">Garage clearance height: 2 m</span>"
+      ]},
+      { title: "Pick up your keys", items: [
+        "Open the <strong>main entrance door</strong> with the code from your email.",
+        "In the entrance area you'll find a <strong>white key box on the left</strong>. Its code is also in your email.",
+        "Your key opens the <strong>entrance door, your apartment and the underground garage</strong>."
+      ]},
+      { title: "Your apartment", items: [
+        "Your apartment is ready from <strong>4:00 PM</strong>. Number and floor are in your email.",
+        "@wlan"
+      ]},
+      { title: "Departure", items: [
+        "Check-out on your day of departure is <strong>by 9:30 AM at the latest</strong>.",
+        "Please put the keys back <strong>into the key box</strong> in the entrance area only on your day of departure."
+      ]}
+    ]
   }
 };
-
-const SLUG = "historical";
-
-function applyHaus(){
-  const haus = (typeof HAEUSER !== "undefined" && HAEUSER[SLUG]) ? HAEUSER[SLUG] : {};
-  const fill = (rowId, valId, val) => {
-    const row = document.getElementById(rowId), el = document.getElementById(valId);
-    if(!row || !el) return;
-    if(val && String(val).trim()){ el.textContent = val; row.style.display = ""; }
-    else row.style.display = "none";
-  };
-  fill("rowAdresse", "hausAdresse", haus.adresse);
-  fill("rowWlan",    "hausWlan",    haus.wlan);
-  fill("rowWlanPw",  "hausWlanPw",  haus.wlanpasswort);
-  const cl = document.getElementById("callLink");
-  if(cl && typeof MYALPS_TEL !== "undefined" && MYALPS_TEL) cl.setAttribute("href", "tel:" + MYALPS_TEL);
-}
-
-function setLang(lang){
-  const dict = content[lang];
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el=>{
-    const key = el.getAttribute("data-i18n");
-    if(dict[key] !== undefined) el.innerHTML = dict[key];
-  });
-  document.querySelectorAll(".langbar button").forEach(b=>{
-    b.setAttribute("aria-pressed", b.dataset.lang === lang ? "true" : "false");
-  });
-  applyHaus();
-}
-
-document.querySelectorAll(".langbar button").forEach(b=>{
-  b.addEventListener("click", ()=>setLang(b.dataset.lang));
-});
-
-const nav = (navigator.language || "de").slice(0,2).toLowerCase();
-setLang(content[nav] ? nav : "de");
 </script>
+<script src="../../assets/anreise.js"></script>
 </body>
 </html>

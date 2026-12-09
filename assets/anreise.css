@@ -1,0 +1,66 @@
+/* MYALPS · Anreise-Seiten – gemeinsames Aussehen fuer alle Haeuser */
+:root{
+  --spruce:#123a31;--spruce-deep:#0d2b25;--snow:#f6f4ed;--card:#ffffff;
+  --ink:#182320;--muted:#5e6c65;--amber:#e6a13c;--amber-deep:#b9762a;
+  --line:#e5e0d3;--line-dark:rgba(255,255,255,.14);
+  --warn:#b3261e;--warn-bg:#fdecea;
+  --display:"Bricolage Grotesque",sans-serif;
+  --body:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--snow);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh}
+.wrap{max-width:560px;margin:0 auto;background:var(--snow)}
+
+.langbar{display:flex;justify-content:flex-end;gap:6px;padding:14px 20px 0}
+.langbar button{font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.04em;color:#cdd8d3;background:transparent;border:1px solid var(--line-dark);border-radius:999px;padding:5px 12px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.langbar button:hover{background:rgba(255,255,255,.08)}
+.langbar button[aria-pressed="true"]{background:var(--amber);color:var(--spruce-deep);border-color:var(--amber)}
+.langbar button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+.hero{background:var(--spruce);color:#eef3f0;padding:0 24px}
+.hero-inner{padding:34px 0 60px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:5px}
+.brand{font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:.01em;color:var(--amber)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,8.5vw,42px);line-height:1.08;letter-spacing:-.01em;margin:16px 0 14px}
+.hero p{font-size:17px;color:#c3d1cb;max-width:32ch}
+.ridge{display:block;width:100%;height:44px;color:var(--snow)}
+
+.content{padding:8px 20px 40px}
+
+.mail-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:18px 20px;margin-top:-24px;position:relative;box-shadow:0 12px 30px -18px rgba(18,58,49,.4);display:flex;gap:14px;align-items:flex-start}
+.mail-icon{flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:#fbf0dc;color:var(--amber-deep);display:flex;align-items:center;justify-content:center}
+.mail-icon svg{width:22px;height:22px}
+.mail-card p{color:var(--muted);font-size:15px}
+.mail-card strong{color:var(--ink);font-weight:600}
+
+.steps-title{font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:34px 0 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;margin-top:16px}
+.step-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.step-num{flex:0 0 32px;width:32px;height:32px;border-radius:50%;background:var(--spruce);color:#fff;font-family:var(--display);font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center}
+.step h2{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.2}
+.step ul{list-style:none}
+.step li{position:relative;padding:7px 0 7px 18px;font-size:15.5px;color:var(--ink)}
+.step li::before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.step li strong{font-weight:600}
+.step li .sub{display:block;color:var(--muted);font-size:14px}
+.step li.alert{background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;margin:6px 0;font-weight:600}
+.step li.alert::before{display:none}
+
+.warn{margin-top:26px;background:var(--warn-bg);border:1px solid #f3c6c2;border-left:4px solid var(--warn);border-radius:14px;padding:18px 20px;color:var(--warn);font-size:15px}
+.warn strong{display:block;font-family:var(--display);font-size:17px;margin-bottom:4px}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:600;font-size:15.5px;padding:15px 10px;border-radius:12px;transition:background .15s}
+.btn svg{width:19px;height:19px}
+.btn-call{background:var(--spruce);color:#fff}
+.btn-call:hover{background:var(--spruce-deep)}
+.btn-mail{background:var(--card);color:var(--spruce);border:1px solid var(--line)}
+.btn-mail:hover{background:#efece3}
+.btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.reach{text-align:center;color:var(--muted);font-size:13.5px;margin-top:10px}
+
+footer{text-align:center;padding:30px 20px 40px;color:var(--muted);font-size:12.5px}
+footer .fbrand{font-family:var(--display);font-weight:600;color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Anreise · MYALPS Mühlhof</title>
+<!-- ============================================================= -->
+<!--  MYALPS · ANREISE-INFOS  (Link aus der Anreise-E-Mail)        -->
+<!--  Texte DE/EN unten in "ANREISE". Adresse/WLAN/Parken kommen   -->
+<!--  aus haeuser.js. Aussehen: assets/anreise.css + anreise.js    -->
+<!--  NIEMALS Tuercodes, Safe-Codes oder Apartment-Nr. eintragen!  -->
+<!-- ============================================================= -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/anreise.css">
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script src="../../haeuser.js"></script>
+<script>
+window.ANREISE = {
+  slug: "muehlhof",
+  name: "MYALPS Mühlhof",
+  de: {
+    heroSub: "Das MYALPS Mühlhof hat keine Rezeption – hier findest du Schritt für Schritt, wie du zu deinem Apartment kommst.",
+    mailNote: "<strong>Dein Apartment und das Stockwerk</strong> stehen in deiner persönlichen E-Mail von MYALPS.",
+    steps: [
+      { title: "Ankommen &amp; Parken", items: [
+        "@adresse",
+        "Parke dein Auto bitte im <strong>Carport</strong> auf dem Platz, der mit <strong>deinem Apartmentnamen</strong> markiert ist.",
+        "Steht jemand auf deinem Platz, stell dich bitte vorerst <strong>gegenüber der Haustüre auf den Schotterparkplatz</strong> und melde dich bei uns – wir kümmern uns darum."
+      ]},
+      { title: "Ins Haus &amp; ins Apartment", items: [
+        "Die <strong>Haupteingangstüre</strong> ist täglich <strong>bis 00:00 Uhr</strong> geöffnet.",
+        "!Du kommst später als 00:00 Uhr an? Bitte gib uns kurz vorher Bescheid.",
+        "Geh direkt in dein Apartment – es ist ab <strong>16:00 Uhr</strong> bezugsfertig.",
+        "Die <strong>Apartmentschlüssel hängen an der Garderobe</strong>. Sie öffnen auch die Haupteingangstüre.",
+        "@wlan"
+      ]},
+      { title: "Frühstück: Brötchen-Service", items: [
+        "Du kannst <strong>Brötchen, Marmeladen, Butter, Aufschnitt und Getränke</strong> für deinen ganzen Aufenthalt vorbestellen. Den Link zur Bestellung findest du in deiner E-Mail.",
+        "<strong>Unser Tipp:</strong> Pro Bestellung fällt ein kleiner Unkostenbeitrag an. Bestell am besten gleich für mehrere Tage – dann zahlst du ihn nur einmal.",
+        "Der Bäcker legt die frischen Brötchen um ca. <strong>06:00 Uhr</strong> in die <strong>Holz-Brotbox vor der Haupteingangstüre</strong>.",
+        "Bestellschluss ist <strong>16:00 Uhr am Vortag</strong>. Für Samstag und Sonntag bitte <strong>bis Freitag 16:00 Uhr</strong> bestellen."
+      ]},
+      { title: "Abreise", items: [
+        "Check-out ist am Abreisetag <strong>spätestens um 09:30 Uhr</strong>."
+      ]}
+    ]
+  },
+  en: {
+    heroSub: "MYALPS Mühlhof has no reception – here is how to get to your apartment, step by step.",
+    mailNote: "<strong>Your apartment and its floor</strong> are in your personal email from MYALPS.",
+    steps: [
+      { title: "Arrival &amp; parking", items: [
+        "@adresse",
+        "Please park in the <strong>carport</strong> on the space marked with <strong>your apartment name</strong>.",
+        "If someone is in your space, please park on the <strong>gravel lot opposite the front door</strong> for now and let us know – we'll sort it out."
+      ]},
+      { title: "Into the house &amp; your apartment", items: [
+        "The <strong>main entrance door</strong> is open daily <strong>until midnight</strong>.",
+        "!Arriving after midnight? Please let us know in advance.",
+        "Go straight to your apartment – it is ready from <strong>4:00 PM</strong>.",
+        "The <strong>apartment keys hang on the coat rack</strong>. They also open the main entrance door.",
+        "@wlan"
+      ]},
+      { title: "Breakfast: bread roll service", items: [
+        "You can pre-order <strong>bread rolls, jams, butter, cold cuts and drinks</strong> for your entire stay. The order link is in your email.",
+        "<strong>Our tip:</strong> a small service fee is charged per order. Order for several days at once – then you only pay it once.",
+        "The baker places the fresh rolls in the <strong>wooden bread box in front of the main entrance</strong> at around <strong>6:00 AM</strong>.",
+        "Order by <strong>4:00 PM the day before</strong>. For Saturday and Sunday, please order <strong>by Friday 4:00 PM</strong>."
+      ]},
+      { title: "Departure", items: [
+        "Check-out on your day of departure is <strong>by 9:30 AM at the latest</strong>."
+      ]}
+    ]
+  }
+};
+</script>
+<script src="../../assets/anreise.js"></script>
+</body>
+</html>
