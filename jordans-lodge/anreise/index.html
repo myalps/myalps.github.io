@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Anreise · MYALPS Jordans Lodge</title>
+<!-- ============================================================= -->
+<!--  MYALPS · ANREISE-INFOS  (Link aus der Anreise-E-Mail)        -->
+<!--  Texte DE/EN unten in "ANREISE". Adresse/WLAN kommen          -->
+<!--  aus haeuser.js. Aussehen: assets/anreise.css + anreise.js    -->
+<!--  NIEMALS Tuercodes, Safe-Codes oder Apartment-Nr. eintragen!  -->
+<!-- ============================================================= -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/anreise.css">
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script src="../../haeuser.js"></script>
+<script>
+window.ANREISE = {
+  slug: "jordans-lodge",
+  name: "MYALPS Jordans Lodge",
+  de: {
+    heroSub: "Die Jordans Lodge hat keine Rezeption – hier findest du Schritt für Schritt, wie du zu deinem Apartment kommst.",
+    mailNote: "Den <strong>Code für den Schlüsselsafe</strong> findest du aus Sicherheitsgründen nur in deiner persönlichen E-Mail von MYALPS.",
+    steps: [
+      { title: "Ankommen &amp; Parken", items: [
+        "@adresse",
+        "Bitte parke <strong>vor dem Haus</strong> auf den <strong>markierten Parkplätzen</strong>."
+      ]},
+      { title: "Schlüsselkarten holen", items: [
+        "Die Schlüsselkarten für dein Apartment liegen im <strong>schwarzen Schlüsselsafe rechts neben der Haustüre</strong>.",
+        "Den Code findest du in deiner E-Mail."
+      ]},
+      { title: "Dein Apartment", items: [
+        "Dein Apartment ist ab <strong>16:00 Uhr</strong> bezugsfertig.",
+        "@wlan"
+      ]},
+      { title: "Ski- &amp; Bike-Raum", items: [
+        "Direkt <strong>zwischen Haus und Garagentor</strong> gibt es einen abgesicherten <strong>Ski- und Bike-Raum mit Skischuh-Trockner</strong>.",
+        "Den Code für den Ski- und Bike-Raum findest du im Eingangsbereich des Hauses.",
+        "!Ski, Skistöcke und Skischuhe dürfen nicht ins Apartment – bitte lagere dein Equipment ausschließlich im Skiraum."
+      ]},
+      { title: "Nachtruhe", items: [
+        "Aus Respekt gegenüber den anderen Gästen und dem <strong>Eigentümer, der im Haus wohnt</strong>, gilt <strong>ab 22:00 Uhr Nachtruhe</strong>."
+      ]},
+      { title: "Abreise", items: [
+        "Check-out ist am Abreisetag <strong>spätestens um 09:30 Uhr</strong>.",
+        "Bitte gib die Schlüsselkarten bei der Abreise wieder <strong>in den Schlüsselsafe</strong>. Danke!"
+      ]}
+    ]
+  },
+  en: {
+    heroSub: "Jordans Lodge has no reception – here is how to get to your apartment, step by step.",
+    mailNote: "For security reasons, the <strong>key safe code</strong> is only in your personal email from MYALPS.",
+    steps: [
+      { title: "Arrival &amp; parking", items: [
+        "@adresse",
+        "Please park <strong>in front of the house</strong> on the <strong>marked parking spaces</strong>."
+      ]},
+      { title: "Pick up your key cards", items: [
+        "The key cards for your apartment are in the <strong>black key safe to the right of the front door</strong>.",
+        "The code is in your email."
+      ]},
+      { title: "Your apartment", items: [
+        "Your apartment is ready from <strong>4:00 PM</strong>.",
+        "@wlan"
+      ]},
+      { title: "Ski &amp; bike room", items: [
+        "Right <strong>between the house and the garage door</strong> there is a secure <strong>ski and bike room with a ski boot dryer</strong>.",
+        "You'll find the code for the ski and bike room in the entrance area of the house.",
+        "!Skis, poles and ski boots are not allowed in the apartment – please store your equipment in the ski room only."
+      ]},
+      { title: "Quiet hours", items: [
+        "Out of respect for the other guests and the <strong>owner, who lives in the house</strong>, please keep <strong>quiet from 10:00 PM</strong>."
+      ]},
+      { title: "Departure", items: [
+        "Check-out on your day of departure is <strong>by 9:30 AM at the latest</strong>.",
+        "Please put the key cards back <strong>into the key safe</strong> when you leave. Thank you!"
+      ]}
+    ]
+  }
+};
+</script>
+<script src="../../assets/anreise.js"></script>
+</body>
+</html>
