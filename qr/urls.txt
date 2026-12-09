@@ -18,3 +18,4 @@ MYALPS Pure             https://myalps.github.io/pure/anreise/
 MYALPS White Pearl      https://myalps.github.io/white-pearl/anreise/
 MYALPS Cecilia Main     https://myalps.github.io/cecilia/anreise/
 MYALPS Cecilia Penthouse https://myalps.github.io/cecilia/anreise-penthouse/
+MYALPS Himmelreich      https://myalps.github.io/himmelreich/anreise/
