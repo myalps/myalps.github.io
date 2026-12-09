@@ -8,3 +8,6 @@ MYALPS White Pearl      https://myalps.github.io/white-pearl/
 MYALPS Chalet Pirchhof  https://myalps.github.io/pirchhof/
 MYALPS Jordans Lodge    https://myalps.github.io/jordans-lodge/
 MYALPS Himmelreich      https://myalps.github.io/himmelreich/
+
+ANREISE-SEITEN (Link in der Anreise-E-Mail)
+MYALPS Historical       https://myalps.github.io/historical/anreise/
