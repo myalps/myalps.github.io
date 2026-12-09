@@ -15,3 +15,4 @@ MYALPS Tirol            https://myalps.github.io/tirol/anreise/
 MYALPS Historical       https://myalps.github.io/historical/anreise/
 MYALPS Mühlhof          https://myalps.github.io/muehlhof/anreise/
 MYALPS Pure             https://myalps.github.io/pure/anreise/
+MYALPS White Pearl      https://myalps.github.io/white-pearl/anreise/
