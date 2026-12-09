@@ -133,8 +133,8 @@ const HAEUSER = {
   /* ---------- MYALPS Himmelreich ---------- */
   "himmelreich": {
     adresse:      "Burgstein 402, 6444 Längenfeld",
-    wlan:         "",
-    wlanpasswort: ""
+    wlan:         "Wlan_Gast",
+    wlanpasswort: "himmelreich"
   }
 
 };
