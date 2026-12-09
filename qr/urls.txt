@@ -9,5 +9,9 @@ MYALPS Chalet Pirchhof  https://myalps.github.io/pirchhof/
 MYALPS Jordans Lodge    https://myalps.github.io/jordans-lodge/
 MYALPS Himmelreich      https://myalps.github.io/himmelreich/
 
-ANREISE-SEITEN (Link in der Anreise-E-Mail)
+ANREISE-SEITEN (Link in der Anreise-E-Mail; Englisch: ?lang=en anhaengen)
+MYALPS Ötztal           https://myalps.github.io/oetztal/anreise/
+MYALPS Tirol            https://myalps.github.io/tirol/anreise/
 MYALPS Historical       https://myalps.github.io/historical/anreise/
+MYALPS Mühlhof          https://myalps.github.io/muehlhof/anreise/
+MYALPS Pure             https://myalps.github.io/pure/anreise/
