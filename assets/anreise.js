@@ -12,6 +12,7 @@
      "@parken"   -> Parken-Text aus haeuser.js
      "@wlan"     -> WLAN-Name + Passwort aus haeuser.js
      "!Text"     -> rot hervorgehobene Warnzeile
+     "@bild:datei.jpg" -> Bild (z. B. Parkplan) aus dem Ordner der Seite
    =================================================================== */
 (function(){
   "use strict";
@@ -25,6 +26,8 @@
       lblParking:"Parken:",
       lblWifi:"WLAN:",
       lblWifiPw:"Passwort:",
+      imgAlt:"Parkplan",
+      imgHint:"Antippen zum Vergrößern",
       warnTitle:"Achtung: MYALPS schreibt nie per WhatsApp!",
       warnBody:"Wenn du über WhatsApp eine Nachricht zu deinem Aufenthalt bekommst, ist sie nicht von uns. Bitte nicht antworten und keine Links öffnen – melde dich lieber direkt bei uns.",
       callLabel:"Anrufen",
@@ -40,6 +43,8 @@
       lblParking:"Parking:",
       lblWifi:"Wi-Fi:",
       lblWifiPw:"Password:",
+      imgAlt:"Parking plan",
+      imgHint:"Tap to enlarge",
       warnTitle:"Please note: MYALPS never contacts you via WhatsApp!",
       warnBody:"If you receive a WhatsApp message about your stay, it is not from us. Please don't reply or open any links – contact us directly instead.",
       callLabel:"Call",
@@ -73,6 +78,10 @@
       if(!has(H.wlan)) return "";
       const pw = has(H.wlanpasswort) ? `<span class="sub">${t.lblWifiPw} <strong>${esc(H.wlanpasswort)}</strong></span>` : "";
       return `<li>${t.lblWifi} <strong>${esc(H.wlan)}</strong>${pw}</li>`;
+    }
+    if(line.indexOf("@bild:") === 0){
+      const f = esc(line.slice(6));
+      return `<li class="bild"><a href="${f}" target="_blank" rel="noopener"><img src="${f}" alt="${esc(t.imgAlt)}" loading="lazy"></a><span class="sub">${t.imgHint}</span></li>`;
     }
     if(line.charAt(0) === "!") return `<li class="alert">${line.slice(1)}</li>`;
     return `<li>${line}</li>`;
