@@ -45,6 +45,10 @@ h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,8.5vw,42px);l
 .step li strong{font-weight:600}
 .step li a{color:var(--spruce);text-decoration:none;border-bottom:2px solid var(--amber)}
 .step li a:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.step li a[href*="bread-shop"],.step li a[href*="markone"]{display:flex;width:fit-content;align-items:center;gap:8px;margin-top:10px;padding:12px 20px;border:0;border-radius:12px;background:var(--spruce);color:#fff;font-weight:600;font-size:15.5px;text-decoration:none}
+.step li a[href*="bread-shop"]:hover,.step li a[href*="markone"]:hover{background:var(--spruce-deep)}
+.step li a[href*="bread-shop"] strong,.step li a[href*="markone"] strong{color:#fff}
+.step li a[href*="bread-shop"]::before,.step li a[href*="markone"]::before{content:"🥐"}
 .step li .sub{display:block;color:var(--muted);font-size:14px}
 .step li.alert{background:var(--warn-bg);color:var(--warn);border-radius:10px;padding:10px 12px;margin:6px 0;font-weight:600}
 .step li.alert::before{display:none}
