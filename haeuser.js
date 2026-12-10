@@ -44,8 +44,8 @@ const HAEUSER = {
     wlan:         "MYALPS",
     wlanpasswort: "myalpsguest",
     parken: {
-      de: "In der Tiefgarage oder überall dort, wo gepflastert ist.",
-      en: "In the underground garage or anywhere on the paved areas."
+      de: "In der Tiefgarage – gerne aber auch vor dem Haus, überall dort, wo Pflastersteine sind. Durchfahrtshöhe Tiefgarage: 2,20 m.",
+      en: "In the underground garage – or feel free to park in front of the house, anywhere on the paved (cobblestone) areas. Underground garage clearance height: 2.20 m."
     }
   },
 
