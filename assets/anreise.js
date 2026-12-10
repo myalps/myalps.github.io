@@ -68,7 +68,13 @@
 
   function item(line, lang, t){
     if(line === "@adresse"){
-      return has(H.adresse) ? `<li>${t.lblAddress} <strong>${esc(H.adresse)}</strong></li>` : "";
+      if(!has(H.adresse)) return "";
+      /* Antippen oeffnet die Navigation: iPhone/iPad/Mac -> Apple Karten, sonst Google Maps */
+      const ziel = encodeURIComponent(H.adresse + ", Österreich");
+      const apple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+      const url = apple ? "https://maps.apple.com/?daddr=" + ziel : "https://www.google.com/maps/dir/?api=1&destination=" + ziel;
+      const pin = '<svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+      return `<li>${t.lblAddress} <a class="maplink" href="${url}" target="_blank" rel="noopener">${pin}<strong>${esc(H.adresse)}</strong></a></li>`;
     }
     if(line === "@parken"){
       const p = H.parken && H.parken[lang];
