@@ -107,7 +107,6 @@
           <div class="eyebrow">${t.eyebrow}</div>
           <div class="brand">${esc(A.name)}</div>
           <h1>${t.heroTitle}</h1>
-          <p>${t.heroSub || ""}</p>
         </div>
       </div>
       ${RIDGE}
