@@ -33,7 +33,8 @@
       callLabel:"Anrufen",
       mailLabel:"E-Mail",
       reach:"+43 720 502525 · info@myalps.at · täglich 07:30 – 19:00 Uhr",
-      footer:"Wir wünschen dir eine gute Anreise und einen tollen Aufenthalt."
+      footer:"Wir wünschen dir eine gute Anreise und einen tollen Aufenthalt.",
+      firma:"Ein Produkt der MYALPS Hospitality GmbH · Familiengeführte Apartments und Chalets im Ötztal"
     },
     en:{
       eyebrow:"Your arrival at",
@@ -50,7 +51,8 @@
       callLabel:"Call",
       mailLabel:"Email",
       reach:"+43 720 502525 · info@myalps.at · daily 7:30 am – 7:00 pm",
-      footer:"Have a safe journey and a wonderful stay."
+      footer:"Have a safe journey and a wonderful stay.",
+      firma:"A product of MYALPS Hospitality GmbH · Family-run apartments and chalets in the Ötztal"
     }
   };
 
@@ -129,7 +131,7 @@
           <a class="btn btn-mail" href="mailto:info@myalps.at">${ICON_MAIL}<span>${t.mailLabel}</span></a>
         </div>
         <p class="reach">${t.reach}</p>
-        <footer><span class="fbrand">MYALPS</span> · ${t.footer}</footer>
+        <footer><span class="fbrand">MYALPS</span> · ${t.footer}<span class="ability">Powered by MYALPS Ability<span>${t.firma}</span></span></footer>
       </div>`;
 
     document.querySelectorAll(".langbar button").forEach(b => {

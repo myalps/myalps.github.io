@@ -190,6 +190,8 @@
     color:var(--muted);font-size:12.5px;
   }
   footer .fbrand{font-family:var(--display);font-weight:600;color:var(--ink)}
+  footer .ability{display:block;margin-top:12px;font-size:11.5px;line-height:1.5}
+  footer .ability span{display:block}
 
   @media (prefers-reduced-motion:reduce){
     *{transition:none!important;animation:none!important}
@@ -324,6 +326,7 @@
 
     <footer>
       <span class="fbrand">MYALPS</span> · <span data-i18n="footer"></span>
+      <span class="ability">Powered by MYALPS Ability<span data-i18n="firma"></span></span>
     </footer>
 
   </div>
@@ -354,7 +357,8 @@ const content = {
     valErreichbar:"Täglich von 07:30 bis 19:00 Uhr",
     lblHinweis:"Hinweis",
     callLabel:"MYALPS anrufen",
-    footer:"Wir wünschen dir einen schönen Aufenthalt."
+    footer:"Wir wünschen dir einen schönen Aufenthalt.",
+    firma:"Ein Produkt der MYALPS Hospitality GmbH · Familiengeführte Apartments und Chalets im Ötztal"
   },
   en:{
     eyebrow:"Welcome to",
@@ -375,7 +379,8 @@ const content = {
     valErreichbar:"Daily from 7:30 am to 7:00 pm",
     lblHinweis:"Please note",
     callLabel:"Call MYALPS",
-    footer:"We wish you a wonderful stay."
+    footer:"We wish you a wonderful stay.",
+    firma:"A product of MYALPS Hospitality GmbH · Family-run apartments and chalets in the Ötztal"
   }
 };
 

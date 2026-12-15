@@ -72,6 +72,8 @@ h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,8.5vw,42px);l
 
 footer{text-align:center;padding:30px 20px 40px;color:var(--muted);font-size:12.5px}
 footer .fbrand{font-family:var(--display);font-weight:600;color:var(--ink)}
+footer .ability{display:block;margin-top:12px;font-size:11.5px;line-height:1.5}
+footer .ability span{display:block}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .step li a.maplink{display:inline-flex;align-items:center;gap:4px}
