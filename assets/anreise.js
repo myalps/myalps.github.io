@@ -34,7 +34,7 @@
       mailLabel:"E-Mail",
       reach:"+43 720 502525 · info@myalps.at · täglich 07:30 – 19:00 Uhr",
       footer:"Wir wünschen dir eine gute Anreise und einen tollen Aufenthalt.",
-      firma:"Ein Produkt der MYALPS Hospitality GmbH · Familiengeführte Apartments und Chalets im Ötztal"
+      firma:"Ein Produkt der MYALPS Hospitality GmbH · Familiengeführte Apartments und Chalets im Ötztal ❤︎"
     },
     en:{
       eyebrow:"Your arrival at",
@@ -52,7 +52,7 @@
       mailLabel:"Email",
       reach:"+43 720 502525 · info@myalps.at · daily 7:30 am – 7:00 pm",
       footer:"Have a safe journey and a wonderful stay.",
-      firma:"A product of MYALPS Hospitality GmbH · Family-run apartments and chalets in the Ötztal"
+      firma:"A product of MYALPS Hospitality GmbH · Family-run apartments and chalets in the Ötztal ❤︎"
     }
   };
 
