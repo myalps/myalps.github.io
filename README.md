@@ -8,9 +8,33 @@ allgemeinen MYALPS-Nummer. Gäste werden geduzt.
 
 ---
 
+## Zwei getrennte Programme
+
+Check-in-Seiten und Anreise-Seiten teilen sich keine Datei. Eine Änderung
+am einen ändert das andere nie.
+
+| | Check-in-Seiten | Anreise-Seiten |
+|---|---|---|
+| Aufruf | QR-Code am Haus | Link aus der Anreise-E-Mail |
+| Adresse | `/tirol/` | `/tirol/anreise/` |
+| Anzahl | 10 | 11 (Cecilia: `anreise/` und `anreise-penthouse/`) |
+| Adresse, WLAN, Parken, Telefon | `haeuser.js` | `assets/anreise-hausdaten.js` |
+| Texte je Haus | `<haus>/index.html` | `<haus>/anreise/index.html` |
+| Aussehen | in `<haus>/index.html` | `assets/anreise.css`, `assets/anreise.js` |
+| Öffnen per Doppelklick | `HAUSDATEN BEARBEITEN.cmd` | `ANREISE-DATEN BEARBEITEN.cmd` |
+
+Der Ordner `assets` gehört nur den Anreise-Seiten.
+
+**Wichtig:** Ändert sich etwas wirklich (z. B. ein WLAN-Passwort), muss es
+in **beiden** Hausdaten-Dateien eingetragen werden.
+
+Der Rest dieser Anleitung beschreibt die Check-in-Seiten.
+
+---
+
 ## WO TRAGE ICH DIE HAUSDATEN EIN?
 
-**In der Datei `haeuser.js` – und nur dort.**
+**Für die Check-in-Seiten in der Datei `haeuser.js` – und nur dort.**
 
 Dort steht für jedes der 10 Häuser ein kleiner Block:
 

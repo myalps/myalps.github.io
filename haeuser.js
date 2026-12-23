@@ -1,5 +1,6 @@
 /* ===================================================================
-   MYALPS · HAUSDATEN  —  HIER TRAEGST DU ALLES EIN
+   MYALPS · HAUSDATEN DER CHECK-IN-SEITEN (QR-Code am Haus)
+   Die Anreise-Seiten haben eigene Daten: assets/anreise-hausdaten.js
    -------------------------------------------------------------------
    SO GEHT'S:
      - Nur den Text ZWISCHEN den Anfuehrungszeichen "..." aendern.

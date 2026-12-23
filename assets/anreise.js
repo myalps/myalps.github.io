@@ -8,9 +8,9 @@
              .../anreise/?lang=de  -> immer Deutsch
 
    Sonderzeilen in einer Schritt-Liste:
-     "@adresse"  -> Adresse aus haeuser.js
-     "@parken"   -> Parken-Text aus haeuser.js
-     "@wlan"     -> WLAN-Name + Passwort aus haeuser.js
+     "@adresse"  -> Adresse aus anreise-hausdaten.js
+     "@parken"   -> Parken-Text aus anreise-hausdaten.js
+     "@wlan"     -> WLAN-Name + Passwort aus anreise-hausdaten.js
      "!Text"     -> rot hervorgehobene Warnzeile
      "@bild:datei.jpg" -> Bild (z. B. Parkplan) aus dem Ordner der Seite
    =================================================================== */
